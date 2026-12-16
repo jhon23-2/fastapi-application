@@ -4,12 +4,12 @@ services:
   mysql:
     image: mysql:8.0
     container_name: fastapi_mysql
-    restart: unless-stop
+    restart: always
     environment:
       MYSQL_ROOT_PASSWORD: rootpassword
       MYSQL_DATABASE: persondb
-      MYSQL_USER: root
-      MYSQL_PASSWORD: rootpassword2
+      MYSQL_USER: fastapi_user
+      MYSQL_PASSWORD: fastapi_password
     ports:
       - "3306:3306"
     volumes:

@@ -3,7 +3,7 @@ from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.orm import sessionmaker
 
 # Database connection URL
-DATABASE_URL = "mysql+pymysql://root:rootpassword2@localhost:3306/persondb"
+DATABASE_URL = "mysql+pymysql://fastapi_user:fastapi_password@localhost:3306/persondb"
 
 # Create database engine
 engine = create_engine(DATABASE_URL, echo=True)
