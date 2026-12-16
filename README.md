@@ -44,12 +44,14 @@ take a look at this script
 
 ---  
 
-class PersonResponse(BaseModel):
+
+    class PersonResponse(BaseModel):
     """Used for returning person data (includes ID from database)"""
     id: int
     name: str
     age: int
     last_name: str
+    
     class Config:
         from_attributes = True  # Allows converting SQLAlchemy model to Pydantic
 
