@@ -50,7 +50,6 @@ class PersonResponse(BaseModel):
     name: str
     age: int
     last_name: str
-
     class Config:
         from_attributes = True  # Allows converting SQLAlchemy model to Pydantic
 
